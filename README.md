@@ -45,4 +45,14 @@ See `.env.example`.
 
 ## Deploy
 
-The easiest host is [Vercel](https://vercel.com/new): import this repo, add the environment variables, deploy.
+### GitHub Pages (preview)
+
+`.github/workflows/deploy-pages.yml` builds a static copy of the site and publishes it on every push to `main`.
+One-time setup: **Settings → Pages → Build and deployment → Source: GitHub Actions**.
+
+GitHub Pages only serves static files, so that copy has no server: online checkout, pay-in-person orders,
+the booking form and the contact form show a "call or text us" message instead of submitting.
+
+### Vercel (full site)
+
+For checkout and working forms, host on [Vercel](https://vercel.com/new): import this repo, add the environment variables, deploy.
