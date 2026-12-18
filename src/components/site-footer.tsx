@@ -14,14 +14,10 @@ export function SiteFooter() {
         <div className="flex flex-col gap-1 text-sm md:text-right">
           <a href={`tel:${site.phoneHref}`} className="hover:text-white">{site.phoneDisplay}</a>
           <a href={`mailto:${site.email}`} className="hover:text-white">{site.email}</a>
-          <p className="text-[#8A96AE]">© <CopyrightYear /> {site.name}</p>
+          <p className="text-[#8A96AE]">© {new Date().getFullYear()} {site.name}</p>
         </div>
       </div>
     </footer>
   )
 }
 
-async function CopyrightYear() {
-  "use cache"
-  return new Date().getFullYear()
-}
